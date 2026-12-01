@@ -10,3 +10,13 @@ Self develop project, martial arts syllabus progression tracking and analytics, 
 - Designed to increase digital engagement, encourage knowledge sharing within the community, focused on specific context (Martial Arts)
 
 Current progress - Front end prototype designed,
+
+As of 1 Dec:
+- Initialized Blade, main page, analytics, syllabus list
+
+
+
+
+***new stuff learn for self keep!
+= carbon calendar
+= looping display (even if its not data)
