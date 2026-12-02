@@ -7,7 +7,7 @@
 @endphp
 
 
-<header class=border-b-2 border-black">
+<header class="border-b-2 border-black bg-amber-500 dark:border-gray-700 dark:bg-gray-800">
      <nav class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3">
         <a href="{{route('home')}}" class="text-2xl font-bold">GELANGGANG.</a>
 

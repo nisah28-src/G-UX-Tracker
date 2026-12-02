@@ -50,7 +50,8 @@
     </x-card>
 </div>
 
-<div class="flex flex-row gap-2 m-6 justify-around">
+<div class="flex flex-row gap-2 m-6 justify-around shadow">
+    <x-card :shadow="false">
     <div>
     <h1 class="text-3xl font-bold mb-6 mt-6">Date</h1>   
         <div class="grid grid-cols-7 border-black">
@@ -72,6 +73,7 @@
     
          </div>
     </div>
+    </x-card>
 
 
     <div class="flex flex-col gap-2 mt-20">

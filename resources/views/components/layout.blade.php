@@ -7,9 +7,11 @@
     @vite(['resources/css/app.css', 'resources/js/app.js'])
     <x-navbar />
 </head>
-<body class="min-h-screen bg-[#FDFDFC]">
-    <main class="mx-auto max-w-6xl p-6">
+<body class="flex min-h-screen flex-col bg-neutral-950 text-neutral-100">
+    <main class="mx-auto w-full max-w-6xl flex-1 p-6">
         {{ $slot }}
     </main>
+
+    <x-footer />
 </body>
 </html>
